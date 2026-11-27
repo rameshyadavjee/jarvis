@@ -54,3 +54,4 @@ jarvis.pid
 config/avatar_photo.cache.npz
 config/face_landmarker.task
 .vendor-ddgs/
+config/api_keys.json
