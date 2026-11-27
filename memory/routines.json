@@ -1,0 +1,130 @@
+{
+ "version": 1,
+ "quiet_hours": "",
+ "routines": [
+  {
+   "id": "rdeb8ac",
+   "name": "Opening briefing",
+   "kind": "builtin",
+   "builtin": "briefing",
+   "text": "",
+   "trigger": {
+    "type": "startup"
+   },
+   "options": {
+    "news": true,
+    "news_topic": "top world news today",
+    "extra": ""
+   },
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": false,
+   "system": true,
+   "enabled": true,
+   "source": "",
+   "created": 1795279915.7125714,
+   "next_ts": 0.0,
+   "last_run": 1795688248.9082193,
+   "runs": 77,
+   "last_result": "ran"
+  },
+  {
+   "id": "r03a251",
+   "name": "Check-in",
+   "kind": "builtin",
+   "builtin": "checkin",
+   "text": "",
+   "trigger": {
+    "type": "idle",
+    "minutes": 15,
+    "cooldown": 20
+   },
+   "options": {
+    "focuses": [
+     "The user's active projects or goals, if any are stored: ask how something is going, or offer a relevant tip.",
+     "The time of day and the user's wellbeing: a warm check-in, a reminder to take a break, or something timely.",
+     "Something genuinely interesting or useful — a fact, a suggestion, or a question based on what you know about this person."
+    ]
+   },
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": true,
+   "system": true,
+   "enabled": false,
+   "source": "",
+   "created": 1795279915.7145638,
+   "next_ts": 0.0,
+   "last_run": 1795334901.7399352,
+   "runs": 3,
+   "last_result": "ran"
+  },
+  {
+   "id": "r6a51a2",
+   "name": "News watch",
+   "kind": "builtin",
+   "builtin": "news_watch",
+   "text": "",
+   "trigger": {
+    "type": "time",
+    "rule": {
+     "type": "interval",
+     "minutes": 30,
+     "start": "00:00",
+     "end": "23:59"
+    }
+   },
+   "options": {},
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": true,
+   "system": true,
+   "enabled": true,
+   "source": "",
+   "created": 1795279915.7175674,
+   "next_ts": 1795689000.0,
+   "last_run": 1795687202.222817,
+   "runs": 38,
+   "last_result": "ran"
+  },
+  {
+   "id": "rb970c7",
+   "name": "open WhatsApp",
+   "kind": "prompt",
+   "builtin": "",
+   "text": "open WhatsApp",
+   "trigger": {
+    "type": "time",
+    "rule": {
+     "type": "weekly",
+     "time": "02:02",
+     "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "options": {},
+   "deliver": "voice",
+   "agent": "general",
+   "minutes": 10,
+   "quiet": false,
+   "system": false,
+   "enabled": false,
+   "source": "",
+   "created": 1795552277.7231016,
+   "next_ts": 1795725120.0,
+   "last_run": 1795552324.7576244,
+   "runs": 1,
+   "last_result": "skipped: missed by 454 min"
+  }
+ ],
+ "seeded": true
+}
