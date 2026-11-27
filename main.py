@@ -1,6 +1,5 @@
 import platform as _platform
 import subprocess as _subprocess
-#AQ.Ab8RN6Ke_0z3e3bypiCfffyQOveQTjWdAXguWw9C_BQ8PdTMQA
 
 # ── Nuclear: force CREATE_NO_WINDOW on EVERY subprocess call on Windows ───────
 # This patches Popen itself, so no per-file flag is needed anywhere.
