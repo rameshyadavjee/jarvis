@@ -1,0 +1,110 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "",
+    "assistant_name": "Jarvis",
+    "user_name": "Ramesh jee",
+    "ui_color": "#00d4ff",
+    "providers": {
+        "creds": {
+            "openai_compat@xai": {
+                "base_url": "https://api.x.ai/v1",
+                "model": "gsk_",
+                "max_tools": "",
+                "max_tool_chars": "",
+                "catalog": "xai",
+                "api_key": "",
+                "vision": ""
+            },
+            "openai_compat@openai": {
+                "base_url": "https://api.openai.com/v1",
+                "model": "chat-latest",
+                "max_tools": "",
+                "max_tool_chars": "",
+                "catalog": "openai",
+                "api_key": "sk-",
+                "vision": "",
+                "vision_model": "chat-latest"
+            },
+            "whisper@local": {
+                "backend": "local",
+                "base_url": "",
+                "api_key": "",
+                "catalog": "local",
+                "model": "base",
+                "device": "cpu",
+                "language": "",
+                "download_root": "",
+                "vision": ""
+            },
+            "system_tts@system": {
+                "catalog": "system",
+                "voice": "",
+                "rate": "0",
+                "vision": ""
+            },
+            "openai_compat@vllm": {
+                "base_url": "http://127.0.0.1:8000/v1",
+                "model": "",
+                "max_tools": "14",
+                "max_tool_chars": "12000",
+                "catalog": "vllm",
+                "api_key": "",
+                "vision": ""
+            },
+            "openai_compat@ollama": {
+                "base_url": "http://127.0.0.1:11434/v1",
+                "model": "",
+                "max_tools": "14",
+                "max_tool_chars": "12000",
+                "catalog": "ollama",
+                "api_key": "",
+                "vision": ""
+            },
+            "openai_compat@custom": {
+                "catalog": "custom",
+                "base_url": "http://127.0.0.1:11434/v1",
+                "model": "",
+                "api_key": "",
+                "vision": "",
+                "max_tools": "0",
+                "max_tool_chars": "0"
+            },
+            "openai_compat@groq": {
+                "base_url": "https://api.groq.com/openai/v1",
+                "model": "",
+                "max_tools": "",
+                "max_tool_chars": "",
+                "catalog": "groq",
+                "api_key": "",
+                "vision": ""
+            },
+            "openai_compat@gemini": {
+                "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+                "model": "Gemini 3 Flash Live",
+                "max_tools": "",
+                "max_tool_chars": "",
+                "catalog": "gemini",
+                "api_key": "",
+                "vision": ""
+            }
+        },
+        "mode": "gemini",
+        "pipeline": {
+            "stt": "whisper@local",
+            "llm": "openai_compat@custom",
+            "tts": "system_tts@system"
+        },
+        "sidecar": "",
+        "sidecar_first": false,
+        "coding": "openai_compat@gemini"
+    },
+    "voice_name": "Aoede",
+    "push_to_talk_enabled": false,
+    "hud_style": "face",
+    "morning_brief_enabled": true,
+    "input_device": "Internal Microphone (Cirrus Logic Superior High Definition Audio)",
+    "output_device": "",
+    "wake_word_enabled": true,
+    "camera_index": 0
+}
